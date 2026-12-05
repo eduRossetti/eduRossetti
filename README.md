@@ -5,19 +5,19 @@ Sou um Aspirante a desenvolvedor com foco em **Front-End/Full-Stack**. Estou sem
 
 
 ## Sobre mim
-- 🎓 Concluí o **curso técnico integrado ao ensino médio em Informática** pelo IFSC.
-- 💻 Atualmente, estou cursando **Sistemas de Informação**.
-- ⌨️ Trabalho como **Desenvolvedor de Software** na empresa AngelLira.
-- 👨‍💻 Também estou fazendo **um curso voltado ao Desenvolvimento Full Stack**.
-- 📱 Possuo conhecimentos básicos em **React Native**.
-- ◼️ Possuo também conhecimentos intermediários na linguagem **C**.
+- 💻 Trabalho como **Desenvolvedor de Software** na **Angel Lira**
+- 🎓 Cursando **Sistemas de Informação** na Unochapecó
+- 🏫 Técnico em **Informática integrado ao ensino médio** pelo IFSC
+- 🧭 Já atuei como **Product Owner**, o que me deu visão de produto e foco em gerar impacto real
 
 ## 🤓 Tecnologias que utilizo
 - JavaScript
+- TypeScript
+- React.js
 - Node.js
-- HTML
-- CSS
+- Next.js
 - Git & GitHub
+- API REST
 
 ## 🌐 Redes sociais
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-eduardorossetti-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/eduardorossetti)
