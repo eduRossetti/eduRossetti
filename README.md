@@ -12,7 +12,6 @@ Sou um Aspirante a desenvolvedor com foco em **Front-End/Full-Stack**. Estou sem
 
 ## 🤓 Tecnologias que utilizo
 - JavaScript
-- TypeScript
 - React.js
 - Node.js
 - Next.js
